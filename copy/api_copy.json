@@ -1,0 +1,35 @@
+[
+    {
+        "timestamp": "2025-11-30 08:10:05",
+        "method": "POST",
+        "url_path": "/api/zaiavkas/",
+        "status_code": 201,
+        "request_data": {
+            "number": "0554081809",
+            "email": "kinimon826@gmail.com",
+            "type": "job",
+            "text": "Хочу  на работу"
+        }
+    },
+    {
+        "timestamp": "2025-11-30 08:11:56",
+        "method": "POST",
+        "url_path": "/api/rabotas/",
+        "status_code": 201,
+        "request_data": {
+            "number": "0707364219",
+            "email": "roberful36@gmail.com",
+            "Human": "worker",
+            "test": false,
+            "money": "30000",
+            "interest": "лежать на кресле"
+        }
+    },
+    {
+        "timestamp": "2025-11-30 08:13:14",
+        "method": "GET",
+        "url_path": "/api/works/",
+        "status_code": 200,
+        "request_data": null
+    }
+]
